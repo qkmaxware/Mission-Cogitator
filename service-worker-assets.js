@@ -1,5 +1,5 @@
 self.assetsManifest = {
-  "version": "kL6pD6WO",
+  "version": "ZTrmTbA7",
   "assets": [
     {
       "hash": "sha256-KTBCVmIyfz7XBxviAjXBnT0LaMa0fMFRutYsbrztqwk=",
@@ -10,8 +10,8 @@ self.assetsManifest = {
       "url": "_framework/HtmlAgilityPack.st8ng737vz.wasm"
     },
     {
-      "hash": "sha256-Mi0u/iiclQs9XJceivVgvMvFwjyvSjKrNMg98QuPcZY=",
-      "url": "_framework/Kt.exok24e7z2.wasm"
+      "hash": "sha256-0xxGdo5wNR/9KKiEU6CZCBT6vVYab1ZEeg00NkYG0Bk=",
+      "url": "_framework/Kt.910wvrpb83.wasm"
     },
     {
       "hash": "sha256-JIquWE6QXOKyPJuVO8a7kgctmPQwQj/X6Vh/zUjx+Oc=",
@@ -218,10 +218,6 @@ self.assetsManifest = {
       "url": "_framework/blazor.webassembly.958z1vx7fr.js"
     },
     {
-      "hash": "sha256-6Zs8Qr6rmH8SJOyksimMnDGsuk6GCeAC1B+jk/4eN4A=",
-      "url": "_framework/dotnet.55n7nxdf5r.js"
-    },
-    {
       "hash": "sha256-X9HNNO0PWod7guUohAjrSJMj6QxYLCm+SljNYaT8Nho=",
       "url": "_framework/dotnet.native.3bptkeu1pi.wasm"
     },
@@ -232,6 +228,10 @@ self.assetsManifest = {
     {
       "hash": "sha256-6SBqDbLLy460Bxd7wMZoiO97hZfLTuF+HRhWT3elS7U=",
       "url": "_framework/dotnet.runtime.v2rwe8u38b.js"
+    },
+    {
+      "hash": "sha256-SxKOJQKJhRLZySh/Tbn9jbhwKrypbapr7tcYq0nnnN4=",
+      "url": "_framework/dotnet.tuafdrllv5.js"
     },
     {
       "hash": "sha256-SZLtQnRc0JkwqHab0VUVP7T3uBPSeYzxzDnpxPpUnHk=",
@@ -3134,7 +3134,7 @@ self.assetsManifest = {
       "url": "assets/packages/teams/xv26-stealth-battlesuits/units/xv26-stealth-battlesuits-unit-mv75-marker-drone.html"
     },
     {
-      "hash": "sha256-KjvsEJKgS+Oja0T3s5N4eufr3ftIPB/5csQk5d39fnQ=",
+      "hash": "sha256-XV7q/6KXI0YkBOQpALu5fEhNlhvR4ObX3hWt7NAKZ2s=",
       "url": "assets/packages/teams/xv26-stealth-battlesuits/units/xv26-stealth-battlesuits-unit-vx26-shas'vre.html"
     },
     {
@@ -3150,11 +3150,11 @@ self.assetsManifest = {
       "url": "assets/packages/teams/xv26-stealth-battlesuits/units/xv26-stealth-battlesuits-unit-xv26-liberator.html"
     },
     {
-      "hash": "sha256-ZYX66DPIkw6PWskJX6qJq5NWBEM6qfboEvjhXdAD81E=",
+      "hash": "sha256-c/8395CW/P4qPmZbWM4tYObN/yMfoljLgPNmWR1B5j8=",
       "url": "assets/packages/teams/xv26-stealth-battlesuits/units/xv26-stealth-battlesuits-unit-xv26-lodestar.html"
     },
     {
-      "hash": "sha256-9R6jFj9B/uPuBV8grcagNMyRCUmNOUbCcEICORlr59s=",
+      "hash": "sha256-ltwzDaUREbljQ1gQeKdd9REREtFHMtZ4LK3O01Thajo=",
       "url": "assets/packages/teams/xv26-stealth-battlesuits/units/xv26-stealth-battlesuits-unit-xv26-neutraliser.html"
     },
     {
@@ -3250,7 +3250,7 @@ self.assetsManifest = {
       "url": "favicon/web-app-manifest-512x512.png"
     },
     {
-      "hash": "sha256-fTrdcTozdk2gTrpBp28cWkHoFHugb0FOdXqtDaIbW4w=",
+      "hash": "sha256-BEfsPtZEeI6/IkWeKKX+zg29bSJYI8POwXehgKFB11Y=",
       "url": "index.html"
     },
     {
